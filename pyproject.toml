@@ -1,0 +1,15 @@
+[project]
+name = "psg-collector"
+version = "0.1.0"
+description = "Lossless concatenation of segmented Compumedics PSG video files into a single MP4."
+requires-python = ">=3.10"
+# No runtime dependencies — stdlib only.
+
+[tool.isort]
+profile = "black"
+combine_as_imports = true
+known_first_party = ["config", "library"]
+
+[tool.pyright]
+pythonVersion = "3.10"
+typeCheckingMode = "basic"

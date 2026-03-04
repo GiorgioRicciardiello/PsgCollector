@@ -1,0 +1,14 @@
+# PsgCollector — runtime dependencies
+#
+# No third-party Python packages are required.
+# All functionality uses the Python standard library (>=3.10).
+#
+# FFmpeg
+# ------
+# ffmpeg 8.0.1 (essentials build) is bundled under:
+#   library/ffmpeg/bin/ffmpeg.exe
+#   library/ffmpeg/bin/ffprobe.exe
+#
+# The bundled binaries are used by default; no system-level ffmpeg
+# installation is required.  See library/ffmpeg/LICENSE for the
+# FFmpeg licence terms.
